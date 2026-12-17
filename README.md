@@ -1,5 +1,21 @@
 # AI-Powered Sentiment Analysis Dashboard
 
+<div align="center">
+
+<a href="https://github.com/Mohan404040"><img src="https://github.com/Mohan404040.png?size=110" width="92" alt="Mohan V S GitHub profile avatar" /></a>
+
+**Mohan V S** · AI & Robotics · Dayananda Sagar University
+
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Inter&size=19&duration=3400&pause=1000&color=2F81F7&center=true&vCenter=true&width=730&lines=NLP%20and%20Machine%20Learning;Sentiment%20%2B%20Aspect-Based%20Analytics)](https://git.io/typing-svg)
+
+[GitHub](https://github.com/Mohan404040) · [LinkedIn](https://www.linkedin.com/in/mohan077/) · [Portfolio](https://mohan-v-s-aiml-portfolio.lovable.app/)
+
+</div>
+
+---
+
+[![Python](https://img.shields.io/badge/Python-NLP-3776AB?logo=python&logoColor=white)](train.py) [![Streamlit](https://img.shields.io/badge/UI-Streamlit-FF4B4B?logo=streamlit&logoColor=white)](app.py)
+
 A web app that reads feedback, reviews or comments and predicts whether the sentiment is
 **Positive, Negative or Neutral**. It compares **Multinomial Naive Bayes** and
 **Logistic Regression** on **TF-IDF** features and shows everything in a **Streamlit** dashboard
@@ -8,6 +24,14 @@ with charts, model evaluation and aspect-based sentiment.
 ```
 User input (text / CSV) → Preprocessing → TF-IDF + classifier → Dashboard → Evaluation
 ```
+
+## Project at a glance
+
+| Dataset | Models | Best held-out macro-F1 | Dashboard |
+|---|---|---:|---|
+| 14,640 airline tweets | Naive Bayes vs Logistic Regression | **0.724** | Streamlit |
+
+**Maintainer:** [Mohan V S](https://github.com/Mohan404040) · B.Tech AI & Robotics, Dayananda Sagar University. The reported scores below are from the documented experiment, not a fresh rerun.
 
 ## Run it on Google Colab or Kaggle (easiest)
 
@@ -111,14 +135,12 @@ sentiment-dashboard/
 ├── app.py                     # Streamlit dashboard
 ├── train.py                   # command-line training
 ├── requirements.txt
-├── data/
-│   └── sample_reviews.csv     # 25 hand-written example reviews for the CSV tab
-├── sentiment/
-│   ├── data.py                # load + check the dataset
-│   ├── preprocess.py          # text cleaning (keeps negations)
-│   ├── model.py               # TF-IDF pipelines, tuning, evaluation, saving
-│   ├── predict.py             # prediction, explanation, common words
-│   └── absa.py                # aspect-based sentiment
+├── sample_reviews.csv     # 25 hand-written example reviews for the CSV tab
+├── data.py                   # load + check the dataset
+├── preprocess.py             # text cleaning (keeps negations)
+├── model.py                  # TF-IDF pipelines, tuning, evaluation, saving
+├── predict.py                # prediction, explanation, common words
+├── absa.py                # aspect-based sentiment
 └── models/                    # created by training: *.joblib, metrics.json, test_predictions.csv
 ```
 
